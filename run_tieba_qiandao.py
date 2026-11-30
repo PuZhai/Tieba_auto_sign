@@ -310,11 +310,11 @@ if __name__ == "__main__":
     send_key = os.environ.get("SENDKEY") or os.environ.get("SendKey") or os.environ.get("sendkey")
     
     if send_key:
-        api = f'https://sc.ftqq.com/{send_key}.send'
+        api = f'https://sctapi.ftqq.com/{send_key}.send'
         title = "📢 贴吧签到信息"
         summary = f"签到成功 {signed_count} 个，失败 {failed_count} 个，共 {total} 个"
         data = {
-            "text": title,
+            "title": title,
             "desp": f"## {summary}\n\n{notice}"
         }
         try:
